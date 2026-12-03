@@ -1,7 +1,7 @@
 {
  "user": "Amitpallai",
- "total": 147,
- "current_streak": 0,
+ "total": 148,
+ "current_streak": 1,
  "longest_streak": 36,
  "best_day": {
   "date": "2026-11-10",
@@ -22,7 +22,7 @@
   "2026-09": 0,
   "2026-10": 10,
   "2026-11": 77,
-  "2026-12": 0
+  "2026-12": 1
  },
  "days": [
   {
@@ -1862,6 +1862,11 @@
   },
   {
    "date": "2026-12-02",
+   "level": 1,
+   "count": 1
+  },
+  {
+   "date": "2026-12-03",
    "level": 0,
    "count": 0
   }
